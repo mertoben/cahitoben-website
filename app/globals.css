@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FAF7F2;      /* krem/bej */
+  --card: #FFFFFF;    /* kart arka planı */
+  --ink: #111111;     /* ana metin */
+  --muted: #444444;   /* ikincil metin */
+  --accent: #C41E3A;  /* retro kırmızı */
+  --accent-2: #3A57C4;/* lacivert-mavi */
+}
+
+html { background: var(--bg); }
+body { color: var(--ink); @apply antialiased; }
